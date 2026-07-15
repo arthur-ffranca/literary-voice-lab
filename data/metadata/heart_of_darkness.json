@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:19.627595+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Joseph Conrad",
+    "author_slug": "conrad",
+    "title": "Heart of Darkness",
+    "book_slug": "heart_of_darkness",
+    "gutenberg_id": "219",
+    "language": "English",
+    "translator": "Original English",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/219",
+    "text_url": "https://www.gutenberg.org/cache/epub/219/pg219.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    865,
+    214124
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9952
+      ],
+      [
+        10562,
+        20478
+      ],
+      [
+        21089,
+        31005
+      ],
+      [
+        31629,
+        41505
+      ],
+      [
+        42117,
+        52010
+      ],
+      [
+        52638,
+        62570
+      ],
+      [
+        63132,
+        73069
+      ],
+      [
+        73707,
+        83592
+      ],
+      [
+        84213,
+        94104
+      ],
+      [
+        94738,
+        104611
+      ],
+      [
+        105228,
+        115164
+      ],
+      [
+        115729,
+        125709
+      ],
+      [
+        126276,
+        136227
+      ],
+      [
+        136784,
+        146747
+      ],
+      [
+        147323,
+        157259
+      ],
+      [
+        157870,
+        167769
+      ],
+      [
+        168329,
+        178280
+      ],
+      [
+        178891,
+        188793
+      ],
+      [
+        189384,
+        199302
+      ],
+      [
+        199920,
+        209879
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/heart_of_darkness.txt",
+    "bytes": 237072,
+    "sha256": "c0b0bc91c7695f9d01aacb240e82a9b559f57558f98ad0b1f167eba21f6be6f7",
+    "statistics": {
+      "characters": 232924,
+      "words": 41654,
+      "sentences_estimated": 2642,
+      "paragraphs": 260,
+      "unique_characters": 91
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 209879,
+      "words": 38517,
+      "sentences_estimated": 2513,
+      "paragraphs": 205,
+      "unique_characters": 73
+    }
+  },
+  "processed": {
+    "path": "data/processed/heart_of_darkness.txt",
+    "bytes": 202322,
+    "sha256": "ace92ea663d33236cac873cb519c96ec58c7c3b858c2c662c360d953a15467a6",
+    "statistics": {
+      "characters": 198502,
+      "words": 36434,
+      "sentences_estimated": 2352,
+      "paragraphs": 214,
+      "unique_characters": 73
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:21.108795+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Anton Chekhov",
+    "author_slug": "chekhov",
+    "title": "The Black Monk and Other Stories",
+    "book_slug": "the_black_monk",
+    "gutenberg_id": "55307",
+    "language": "English",
+    "translator": "R. E. C. Long",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/55307",
+    "text_url": "https://www.gutenberg.org/cache/epub/55307/pg55307.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    1187,
+    392321
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9975
+      ],
+      [
+        19683,
+        29624
+      ],
+      [
+        39332,
+        49284
+      ],
+      [
+        59021,
+        68899
+      ],
+      [
+        78633,
+        88598
+      ],
+      [
+        98309,
+        108244
+      ],
+      [
+        117974,
+        127898
+      ],
+      [
+        137604,
+        147531
+      ],
+      [
+        157308,
+        167188
+      ],
+      [
+        176933,
+        186901
+      ],
+      [
+        196603,
+        206555
+      ],
+      [
+        216235,
+        226201
+      ],
+      [
+        235903,
+        245840
+      ],
+      [
+        255607,
+        265524
+      ],
+      [
+        275241,
+        285147
+      ],
+      [
+        294874,
+        304796
+      ],
+      [
+        314545,
+        324458
+      ],
+      [
+        334217,
+        344141
+      ],
+      [
+        353886,
+        363784
+      ],
+      [
+        373498,
+        383490
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/the_black_monk.txt",
+    "bytes": 412170,
+    "sha256": "9c265b096e7f005a233d9512cb4e818b40b7047ff08dc32cb961121006f51bc0",
+    "statistics": {
+      "characters": 411137,
+      "words": 70708,
+      "sentences_estimated": 4927,
+      "paragraphs": 1302,
+      "unique_characters": 101
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 383490,
+      "words": 67526,
+      "sentences_estimated": 4794,
+      "paragraphs": 1246,
+      "unique_characters": 86
+    }
+  },
+  "processed": {
+    "path": "data/processed/the_black_monk.txt",
+    "bytes": 199226,
+    "sha256": "694a970ba92992285403f069b239298dd833da9102f5329c2def1fe8f8af8f6e",
+    "statistics": {
+      "characters": 198703,
+      "words": 34837,
+      "sentences_estimated": 2426,
+      "paragraphs": 658,
+      "unique_characters": 85
+    }
+  }
+}

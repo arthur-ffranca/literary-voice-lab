@@ -1,0 +1,52 @@
+{
+  "author": "chekhov",
+  "smoke_test": false,
+  "epochs_requested": 3,
+  "epochs_completed": 3,
+  "gpu_visible": true,
+  "vocabulary_size": 106,
+  "sequence_length": 50,
+  "batch_size": 128,
+  "blocks": {
+    "train": 48,
+    "validation": 6,
+    "test": 6
+  },
+  "characters": {
+    "train": 476700,
+    "validation": 59701,
+    "test": 59785
+  },
+  "sequences": {
+    "train": 474300,
+    "validation": 59401,
+    "test": 59485
+  },
+  "duration_seconds": 609.125,
+  "history": {
+    "accuracy": [
+      0.374729,
+      0.472355,
+      0.507706
+    ],
+    "loss": [
+      2.18556,
+      1.78801,
+      1.655007
+    ],
+    "val_accuracy": [
+      0.445683,
+      0.494975,
+      0.5175
+    ],
+    "val_loss": [
+      1.873707,
+      1.682768,
+      1.591718
+    ]
+  },
+  "test_loss": 1.602094,
+  "test_accuracy": 0.515659,
+  "seed": "It was a quiet evening when",
+  "generated_text": "It was a quiet evening when which the\nword gof, and the books; and an the money. His all the comstacted and the fortoness, and and very and this to the irsaring understand and\nhome who doctor when the repessing his had to his stalled the room his own dever the doctor.\"\n\n\"You was defure to storn.\n\"Why one to inselled\nas a shot"
+}

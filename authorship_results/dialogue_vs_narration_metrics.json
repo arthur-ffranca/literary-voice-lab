@@ -1,0 +1,104 @@
+{
+  "method": "leave-one-book-out character TF-IDF + logistic regression",
+  "selection": "20 lowest and 20 highest dialogue-ratio blocks per author",
+  "results": [
+    {
+      "group": "narration",
+      "samples": 80,
+      "mean_dialogue_ratio": 0.082684,
+      "accuracy": 0.5875,
+      "macro_f1": 0.584151,
+      "book_composition": {
+        "dostoyevsky": {
+          "brothers_karamazov": 4,
+          "crime_and_punishment": 3,
+          "notes_from_underground": 13
+        },
+        "tolstoy": {
+          "anna_karenina": 4,
+          "kreutzer_sonata": 4,
+          "war_and_peace": 12
+        },
+        "conrad": {
+          "heart_of_darkness": 13,
+          "lord_jim": 4,
+          "the_secret_agent": 3
+        },
+        "chekhov": {
+          "lady_with_the_dog": 8,
+          "the_black_monk": 6,
+          "the_duel": 6
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "train_samples": 52,
+          "test_samples": 28,
+          "accuracy": 0.642857
+        },
+        {
+          "fold": 2,
+          "train_samples": 53,
+          "test_samples": 27,
+          "accuracy": 0.481481
+        },
+        {
+          "fold": 3,
+          "train_samples": 55,
+          "test_samples": 25,
+          "accuracy": 0.64
+        }
+      ]
+    },
+    {
+      "group": "dialogue",
+      "samples": 80,
+      "mean_dialogue_ratio": 0.604433,
+      "accuracy": 0.75,
+      "macro_f1": 0.74647,
+      "book_composition": {
+        "dostoyevsky": {
+          "brothers_karamazov": 7,
+          "crime_and_punishment": 11,
+          "notes_from_underground": 2
+        },
+        "tolstoy": {
+          "anna_karenina": 6,
+          "kreutzer_sonata": 11,
+          "war_and_peace": 3
+        },
+        "conrad": {
+          "heart_of_darkness": 7,
+          "lord_jim": 4,
+          "the_secret_agent": 9
+        },
+        "chekhov": {
+          "lady_with_the_dog": 8,
+          "the_black_monk": 5,
+          "the_duel": 7
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "train_samples": 48,
+          "test_samples": 32,
+          "accuracy": 1.0
+        },
+        {
+          "fold": 2,
+          "train_samples": 56,
+          "test_samples": 24,
+          "accuracy": 0.583333
+        },
+        {
+          "fold": 3,
+          "train_samples": 56,
+          "test_samples": 24,
+          "accuracy": 0.583333
+        }
+      ]
+    }
+  ]
+}

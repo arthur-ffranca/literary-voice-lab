@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:20.836915+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Anton Chekhov",
+    "author_slug": "chekhov",
+    "title": "The Duel and Other Stories",
+    "book_slug": "the_duel",
+    "gutenberg_id": "13505",
+    "language": "English",
+    "translator": "Constance Garnett",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/13505",
+    "text_url": "https://www.gutenberg.org/cache/epub/13505/pg13505.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    999,
+    417022
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9933
+      ],
+      [
+        20982,
+        30851
+      ],
+      [
+        41845,
+        51795
+      ],
+      [
+        62782,
+        72689
+      ],
+      [
+        83708,
+        93656
+      ],
+      [
+        104627,
+        114577
+      ],
+      [
+        125508,
+        135442
+      ],
+      [
+        146463,
+        156378
+      ],
+      [
+        167402,
+        177320
+      ],
+      [
+        188281,
+        198245
+      ],
+      [
+        209237,
+        219122
+      ],
+      [
+        230140,
+        240059
+      ],
+      [
+        251058,
+        261004
+      ],
+      [
+        271956,
+        281918
+      ],
+      [
+        292852,
+        302839
+      ],
+      [
+        313769,
+        323727
+      ],
+      [
+        334708,
+        344653
+      ],
+      [
+        355642,
+        365574
+      ],
+      [
+        376554,
+        386453
+      ],
+      [
+        397460,
+        407438
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/the_duel.txt",
+    "bytes": 435972,
+    "sha256": "d525e630be216325b76a8c95c7ac0c64638a66507c5fb70855c1b86450a44bb9",
+    "statistics": {
+      "characters": 435831,
+      "words": 75314,
+      "sentences_estimated": 6290,
+      "paragraphs": 1710,
+      "unique_characters": 99
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 407438,
+      "words": 72159,
+      "sentences_estimated": 6161,
+      "paragraphs": 1654,
+      "unique_characters": 76
+    }
+  },
+  "processed": {
+    "path": "data/processed/the_duel.txt",
+    "bytes": 198754,
+    "sha256": "20dc8314ebe9806cbb048c90471181fd05ad63cb414eaf1e418ed0b38371b747",
+    "statistics": {
+      "characters": 198731,
+      "words": 35117,
+      "sentences_estimated": 3036,
+      "paragraphs": 841,
+      "unique_characters": 74
+    }
+  }
+}

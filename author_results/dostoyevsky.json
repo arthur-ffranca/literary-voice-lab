@@ -1,0 +1,52 @@
+{
+  "author": "dostoyevsky",
+  "smoke_test": false,
+  "epochs_requested": 3,
+  "epochs_completed": 3,
+  "gpu_visible": true,
+  "vocabulary_size": 106,
+  "sequence_length": 50,
+  "batch_size": 128,
+  "blocks": {
+    "train": 48,
+    "validation": 6,
+    "test": 6
+  },
+  "characters": {
+    "train": 476863,
+    "validation": 59599,
+    "test": 59636
+  },
+  "sequences": {
+    "train": 474463,
+    "validation": 59299,
+    "test": 59336
+  },
+  "duration_seconds": 576.227,
+  "history": {
+    "accuracy": [
+      0.380586,
+      0.483346,
+      0.515676
+    ],
+    "loss": [
+      2.159073,
+      1.746481,
+      1.621968
+    ],
+    "val_accuracy": [
+      0.468102,
+      0.517783,
+      0.539503
+    ],
+    "val_loss": [
+      1.796193,
+      1.61588,
+      1.534409
+    ]
+  },
+  "test_loss": 1.566643,
+  "test_accuracy": 0.527083,
+  "seed": "He looked at the door and thought",
+  "generated_text": "He looked at the door and thought with all at her light in his\noffition, and for only the earth. But I’ve\nsome have a grive to the added the face. It he went on The christess of a many betore the offence,\nfor the have our efisted to pannon said the house and were not peaserous\nthere is a thouson, prosecutor, in the part of\nthe same"
+}

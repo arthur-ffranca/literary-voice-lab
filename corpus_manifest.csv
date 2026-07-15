@@ -1,0 +1,13 @@
+author,author_slug,title,book_slug,gutenberg_id,language,translator,max_characters,ebook_url,text_url,status
+Fyodor Dostoyevsky,dostoyevsky,Crime and Punishment,crime_and_punishment,2554,English,Constance Garnett,200000,https://www.gutenberg.org/ebooks/2554,https://www.gutenberg.org/cache/epub/2554/pg2554.txt,ready
+Fyodor Dostoyevsky,dostoyevsky,Notes from the Underground,notes_from_underground,600,English,Constance Garnett,200000,https://www.gutenberg.org/ebooks/600,https://www.gutenberg.org/cache/epub/600/pg600.txt,ready
+Fyodor Dostoyevsky,dostoyevsky,The Brothers Karamazov,brothers_karamazov,28054,English,Constance Garnett,200000,https://www.gutenberg.org/ebooks/28054,https://www.gutenberg.org/cache/epub/28054/pg28054.txt,ready
+Leo Tolstoy,tolstoy,Anna Karenina,anna_karenina,1399,English,Constance Garnett,200000,https://www.gutenberg.org/ebooks/1399,https://www.gutenberg.org/cache/epub/1399/pg1399.txt,ready
+Leo Tolstoy,tolstoy,The Kreutzer Sonata and Other Stories,kreutzer_sonata,689,English,Benjamin R. Tucker,200000,https://www.gutenberg.org/ebooks/689,https://www.gutenberg.org/cache/epub/689/pg689.txt,ready
+Leo Tolstoy,tolstoy,War and Peace,war_and_peace,2600,English,Louise and Aylmer Maude,200000,https://www.gutenberg.org/ebooks/2600,https://www.gutenberg.org/cache/epub/2600/pg2600.txt,ready
+Joseph Conrad,conrad,Heart of Darkness,heart_of_darkness,219,English,Original English,200000,https://www.gutenberg.org/ebooks/219,https://www.gutenberg.org/cache/epub/219/pg219.txt,ready
+Joseph Conrad,conrad,Lord Jim,lord_jim,5658,English,Original English,200000,https://www.gutenberg.org/ebooks/5658,https://www.gutenberg.org/cache/epub/5658/pg5658.txt,ready
+Joseph Conrad,conrad,The Secret Agent: A Simple Tale,the_secret_agent,974,English,Original English,200000,https://www.gutenberg.org/ebooks/974,https://www.gutenberg.org/cache/epub/974/pg974.txt,ready
+Anton Chekhov,chekhov,The Lady with the Dog and Other Stories,lady_with_the_dog,13415,English,Constance Garnett,200000,https://www.gutenberg.org/ebooks/13415,https://www.gutenberg.org/cache/epub/13415/pg13415.txt,ready
+Anton Chekhov,chekhov,The Duel and Other Stories,the_duel,13505,English,Constance Garnett,200000,https://www.gutenberg.org/ebooks/13505,https://www.gutenberg.org/cache/epub/13505/pg13505.txt,ready
+Anton Chekhov,chekhov,The Black Monk and Other Stories,the_black_monk,55307,English,R. E. C. Long,200000,https://www.gutenberg.org/ebooks/55307,https://www.gutenberg.org/cache/epub/55307/pg55307.txt,ready

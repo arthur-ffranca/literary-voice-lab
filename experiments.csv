@@ -1,0 +1,5 @@
+characters,epochs,total_epoch_time_s,avg_epoch_time_s,final_accuracy,final_loss,validation_accuracy,validation_loss,text_quality
+10000,1,,,null,null,null,null,"isolated fragments and mostly invented words"
+50000,3,109,36.3,0.4238,1.9668,0.4334,1.9829,"sentence structure punctuation and real words emerge"
+150000,3,374,124.7,0.5205,1.6094,0.5145,1.6329,"longer patterns more real words and better coherence"
+300000,3,765,255.0,0.5424,1.5087,0.5535,1.4761,"character names scene vocabulary and longer sentence patterns"

@@ -1,0 +1,13 @@
+author,book_slug,title,gutenberg_id,translator,source,characters,words,sentences_estimated,paragraphs,sha256_clean_full
+Fyodor Dostoyevsky,crime_and_punishment,Crime and Punishment,2554,Constance Garnett,download,1134998,203577,16069,3968,49b7a6a39e6400b14474ac1f922de58416cde2bb6180ae034b801329c77de4d4
+Fyodor Dostoyevsky,notes_from_underground,Notes from the Underground,600,Constance Garnett,cache,239706,44201,2642,525,0a69d5d54179ce0d47cb6f96950eb8da894cc5961f08dbc1b7379d3b79e5eb3f
+Fyodor Dostoyevsky,brothers_karamazov,The Brothers Karamazov,28054,Constance Garnett,cache,1934702,351299,25279,5959,1ea1c0653a726940af0116988e26a8772b8a20cacfe565bbc8896b0f315b2c99
+Leo Tolstoy,anna_karenina,Anna Karenina,1399,Constance Garnett,download,1964470,350656,21560,7688,0038451ecbf1378aca42ce48a0683785d09462485c4de9ae206dbef805c1c1ab
+Leo Tolstoy,kreutzer_sonata,The Kreutzer Sonata and Other Stories,689,Benjamin R. Tucker,download,352581,64169,3930,1263,15c5612922106eedec027fa22633939da2c9f2aa41a958bf106c1f6029c139a7
+Leo Tolstoy,war_and_peace,War and Peace,2600,Louise and Aylmer Maude,download,3206590,565120,33254,12107,11cb63215b13fb3748fdcbb6b632735b20883c17096a6efad5d18422f0670001
+Joseph Conrad,heart_of_darkness,Heart of Darkness,219,Original English,download,209879,38517,2513,205,c8abb1c95f950f8009f2e072dd700a2fd0de977bf37d7f22af01b48650f05358
+Joseph Conrad,lord_jim,Lord Jim,5658,Original English,download,709763,128830,9038,702,7b01f30f99ac59c0b1c9152942a748debbba47b0520bc2c59c2198253bd2f266
+Joseph Conrad,the_secret_agent,The Secret Agent: A Simple Tale,974,Original English,download,521770,90575,6274,1632,0459a16058c6592b2eaf7b667362eb87f54fca551c105cceea9f4155c1f163ed
+Anton Chekhov,lady_with_the_dog,The Lady with the Dog and Other Stories,13415,Constance Garnett,download,395331,71408,4570,1511,a700cefc6a6efb6ad19b957886f66cc6869664254417067892b4d93b520a1b68
+Anton Chekhov,the_duel,The Duel and Other Stories,13505,Constance Garnett,download,407438,72159,6161,1654,9287f1db1c89dff59f51a3e734b0ad3db0a909d926e4871754b0f885f23dda77
+Anton Chekhov,the_black_monk,The Black Monk and Other Stories,55307,R. E. C. Long,download,383490,67526,4794,1246,ca9a6ae4c1387750bdd434c494d0493b92dfe0f76c113aba1d57622507d8f130

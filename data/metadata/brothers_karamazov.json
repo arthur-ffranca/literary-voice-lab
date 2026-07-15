@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:17.395351+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Fyodor Dostoyevsky",
+    "author_slug": "dostoyevsky",
+    "title": "The Brothers Karamazov",
+    "book_slug": "brothers_karamazov",
+    "gutenberg_id": "28054",
+    "language": "English",
+    "translator": "Constance Garnett",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/28054",
+    "text_url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    883,
+    1973364
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9996
+      ],
+      [
+        101319,
+        111279
+      ],
+      [
+        202613,
+        212535
+      ],
+      [
+        303953,
+        313893
+      ],
+      [
+        405223,
+        415171
+      ],
+      [
+        506527,
+        516496
+      ],
+      [
+        607847,
+        617738
+      ],
+      [
+        709139,
+        719082
+      ],
+      [
+        810417,
+        820399
+      ],
+      [
+        911731,
+        921644
+      ],
+      [
+        1013052,
+        1022974
+      ],
+      [
+        1114341,
+        1124266
+      ],
+      [
+        1215605,
+        1225542
+      ],
+      [
+        1316949,
+        1326837
+      ],
+      [
+        1418209,
+        1428193
+      ],
+      [
+        1519507,
+        1529461
+      ],
+      [
+        1620808,
+        1630795
+      ],
+      [
+        1722163,
+        1732039
+      ],
+      [
+        1823460,
+        1833355
+      ],
+      [
+        1924737,
+        1934702
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/brothers_karamazov.txt",
+    "bytes": 2039159,
+    "sha256": "a8bda7296fbdcab50c97e3ccd6dde2c10c3bf9d5725fdfeb2b4dc78b62823ce5",
+    "statistics": {
+      "characters": 1992169,
+      "words": 354433,
+      "sentences_estimated": 25408,
+      "paragraphs": 6014,
+      "unique_characters": 104
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 1934702,
+      "words": 351299,
+      "sentences_estimated": 25279,
+      "paragraphs": 5959,
+      "unique_characters": 95
+    }
+  },
+  "processed": {
+    "path": "data/processed/brothers_karamazov.txt",
+    "bytes": 202873,
+    "sha256": "35eb6463e04f81d1c4d4517b0d06c386243bc6e48e05d157a75d99dbfe569d91",
+    "statistics": {
+      "characters": 198832,
+      "words": 36148,
+      "sentences_estimated": 2349,
+      "paragraphs": 495,
+      "unique_characters": 85
+    }
+  }
+}

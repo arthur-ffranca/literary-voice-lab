@@ -1,0 +1,20 @@
+AUTHOR MODEL COMPARISON - SAME LSTM, DATA SIZE AND SPLITS
+============================================================================
+AUTHOR          TIME      VAL ACC   VAL LOSS   TEST ACC   TEST LOSS
+Dostoyevsky     576 s      53.95%     1.5344     52.71%      1.5666
+Tolstoy         588 s      52.99%     1.5825     53.52%      1.5480
+Conrad          611 s      53.06%     1.5881     51.79%      1.6229
+Chekhov         609 s      51.75%     1.5917     51.57%      1.6021
+============================================================================
+CONFIGURATION
+3 books/author | 48 train blocks | 6 validation | 6 test
+Global vocabulary: 106 | Sequence: 50 | Batch: 128 | Epochs: 3
+
+EPOCH VALIDATION ACCURACY
+AUTHOR          EPOCH 1   EPOCH 2   EPOCH 3
+Dostoyevsky      46.81%    51.78%    53.95%
+Tolstoy          45.62%    50.45%    52.99%
+Conrad           45.67%    50.77%    53.06%
+Chekhov          44.57%    49.50%    51.75%
+============================================================================
+RESULT: ALL FOUR AUTHOR MODELS TRAINED SUCCESSFULLY ON GTX 1660 Ti

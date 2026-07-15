@@ -1,0 +1,52 @@
+{
+  "author": "conrad",
+  "smoke_test": false,
+  "epochs_requested": 3,
+  "epochs_completed": 3,
+  "gpu_visible": true,
+  "vocabulary_size": 106,
+  "sequence_length": 50,
+  "batch_size": 128,
+  "blocks": {
+    "train": 48,
+    "validation": 6,
+    "test": 6
+  },
+  "characters": {
+    "train": 476666,
+    "validation": 59642,
+    "test": 59624
+  },
+  "sequences": {
+    "train": 474266,
+    "validation": 59342,
+    "test": 59324
+  },
+  "duration_seconds": 611.237,
+  "history": {
+    "accuracy": [
+      0.383135,
+      0.476591,
+      0.508327
+    ],
+    "loss": [
+      2.141948,
+      1.768175,
+      1.646608
+    ],
+    "val_accuracy": [
+      0.456742,
+      0.507701,
+      0.530585
+    ],
+    "val_loss": [
+      1.855241,
+      1.673881,
+      1.588094
+    ]
+  },
+  "test_loss": 1.622922,
+  "test_accuracy": 0.517935,
+  "seed": "The darkness beyond the river",
+  "generated_text": "The darkness beyond the river with a roath before a little of the bot of his master, and like mares, as the corn in the sphere accompression with all the love made for the fear and could exort as have have do into the days like that said\nand for the park whose open and words would can’t bewards of the mother.  But he added the "
+}

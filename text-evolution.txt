@@ -1,0 +1,46 @@
+TEXT GENERATION EVOLUTION - SEED: Raskolnikov
+============================================================
+
+STAGE 1 - 10,000 characters / 1 epoch
+Accuracy: initial smoke test
+
+Raskolnikov aoF e Io ted ha' Wte nif ve cao Ia hirete Ad hhod
+re IAtsa oret arti, Wh ot nothe p.in . alarin
+
+Observation: mostly isolated characters and invented fragments.
+
+------------------------------------------------------------
+
+STAGE 2 - 50,000 characters / 3 epochs
+Train accuracy: 42.38% | Validation accuracy: 43.34%
+
+Raskolnikov the you meden a lewered on her full on nall...
+"Not fuene of her in as in a lightsers, and her paint on the
+fan wile the flord of dreesing the stand wishs..."
+
+Observation: sentence structure, punctuation and real words emerge.
+
+------------------------------------------------------------
+
+STAGE 3 - 150,000 characters / 3 epochs
+Train accuracy: 52.05% | Validation accuracy: 51.45%
+
+Raskolnikov was have been the ige yours even too, would drunk
+we said, she latter apain speen and really that for my some
+ragged me to you it improsseded of the sefing was sholled,
+he has what the poor of to be...
+
+Observation: longer grammatical patterns and more real English words.
+The model still invents words, but textual coherence improved clearly.
+
+------------------------------------------------------------
+
+STAGE 4 - 300,000 characters / 3 epochs
+Train accuracy: 54.24% | Validation accuracy: 55.35%
+
+Raskolnikov and now! What server him, thought, Nastasya to a gentleman
+overward, he sides with even the parting his only he even about it the
+stairs, and still consusitive the door and to all down his hands...
+
+Observation: a real character name (Nastasya), scene vocabulary,
+dialogue-like punctuation and substantially longer sentence patterns.

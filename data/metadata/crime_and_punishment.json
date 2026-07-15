@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:16.640714+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Fyodor Dostoyevsky",
+    "author_slug": "dostoyevsky",
+    "title": "Crime and Punishment",
+    "book_slug": "crime_and_punishment",
+    "gutenberg_id": "2554",
+    "language": "English",
+    "translator": "Constance Garnett",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/2554",
+    "text_url": "https://www.gutenberg.org/cache/epub/2554/pg2554.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    923,
+    1158108
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9949
+      ],
+      [
+        59264,
+        69198
+      ],
+      [
+        118438,
+        128395
+      ],
+      [
+        177654,
+        187574
+      ],
+      [
+        236867,
+        246837
+      ],
+      [
+        296118,
+        306020
+      ],
+      [
+        355287,
+        365250
+      ],
+      [
+        414539,
+        424450
+      ],
+      [
+        473702,
+        483677
+      ],
+      [
+        532896,
+        542826
+      ],
+      [
+        592144,
+        602072
+      ],
+      [
+        651317,
+        661270
+      ],
+      [
+        710538,
+        720469
+      ],
+      [
+        769801,
+        779728
+      ],
+      [
+        828966,
+        838873
+      ],
+      [
+        888224,
+        898099
+      ],
+      [
+        947383,
+        957331
+      ],
+      [
+        1006643,
+        1016574
+      ],
+      [
+        1065822,
+        1075774
+      ],
+      [
+        1125036,
+        1134998
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/crime_and_punishment.txt",
+    "bytes": 1201725,
+    "sha256": "d139120965c81f10e3f747d891a49babdb49d986b25f7ab25299b1bbf4731146",
+    "statistics": {
+      "characters": 1176911,
+      "words": 206718,
+      "sentences_estimated": 16198,
+      "paragraphs": 4024,
+      "unique_characters": 102
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 1134998,
+      "words": 203577,
+      "sentences_estimated": 16069,
+      "paragraphs": 3968,
+      "unique_characters": 92
+    }
+  },
+  "processed": {
+    "path": "data/processed/crime_and_punishment.txt",
+    "bytes": 203239,
+    "sha256": "ed88b9d737dc401c581341141f32db18443fdcbeb573ab9800fb092294c0021e",
+    "statistics": {
+      "characters": 198758,
+      "words": 35831,
+      "sentences_estimated": 2903,
+      "paragraphs": 685,
+      "unique_characters": 83
+    }
+  }
+}

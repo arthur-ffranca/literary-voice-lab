@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:19.900515+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Joseph Conrad",
+    "author_slug": "conrad",
+    "title": "Lord Jim",
+    "book_slug": "lord_jim",
+    "gutenberg_id": "5658",
+    "language": "English",
+    "translator": "Original English",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/5658",
+    "text_url": "https://www.gutenberg.org/cache/epub/5658/pg5658.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    859,
+    722061
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9953
+      ],
+      [
+        36844,
+        46810
+      ],
+      [
+        73663,
+        83627
+      ],
+      [
+        110492,
+        120463
+      ],
+      [
+        147380,
+        157305
+      ],
+      [
+        184214,
+        194141
+      ],
+      [
+        221007,
+        230964
+      ],
+      [
+        257857,
+        267779
+      ],
+      [
+        294697,
+        304606
+      ],
+      [
+        331475,
+        341435
+      ],
+      [
+        368316,
+        378231
+      ],
+      [
+        405176,
+        415087
+      ],
+      [
+        442004,
+        451909
+      ],
+      [
+        478858,
+        488760
+      ],
+      [
+        515625,
+        525603
+      ],
+      [
+        552461,
+        562424
+      ],
+      [
+        589280,
+        599260
+      ],
+      [
+        626172,
+        636059
+      ],
+      [
+        662965,
+        672895
+      ],
+      [
+        699832,
+        709763
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/lord_jim.txt",
+    "bytes": 751822,
+    "sha256": "e2de6f15eb867e864aa4b5e22410d6dc1c12b7c225a48e2376f6401b71a3b96e",
+    "statistics": {
+      "characters": 740852,
+      "words": 131965,
+      "sentences_estimated": 9167,
+      "paragraphs": 757,
+      "unique_characters": 91
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 709763,
+      "words": 128830,
+      "sentences_estimated": 9038,
+      "paragraphs": 702,
+      "unique_characters": 79
+    }
+  },
+  "processed": {
+    "path": "data/processed/lord_jim.txt",
+    "bytes": 201790,
+    "sha256": "b37c50a54ea6413b5b168cb6e6b666aa99a3a30a89566e1029ee9ed9c5abac6a",
+    "statistics": {
+      "characters": 198790,
+      "words": 36184,
+      "sentences_estimated": 2538,
+      "paragraphs": 243,
+      "unique_characters": 77
+    }
+  }
+}

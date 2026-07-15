@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:20.553890+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Anton Chekhov",
+    "author_slug": "chekhov",
+    "title": "The Lady with the Dog and Other Stories",
+    "book_slug": "lady_with_the_dog",
+    "gutenberg_id": "13415",
+    "language": "English",
+    "translator": "Constance Garnett",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/13415",
+    "text_url": "https://www.gutenberg.org/cache/epub/13415/pg13415.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    1013,
+    404346
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9985
+      ],
+      [
+        20302,
+        30272
+      ],
+      [
+        40589,
+        50529
+      ],
+      [
+        60900,
+        70828
+      ],
+      [
+        81125,
+        91114
+      ],
+      [
+        101433,
+        111395
+      ],
+      [
+        121752,
+        131637
+      ],
+      [
+        142008,
+        151911
+      ],
+      [
+        162296,
+        172231
+      ],
+      [
+        182588,
+        192499
+      ],
+      [
+        202819,
+        212768
+      ],
+      [
+        223149,
+        233084
+      ],
+      [
+        243382,
+        253313
+      ],
+      [
+        263650,
+        273576
+      ],
+      [
+        283983,
+        293884
+      ],
+      [
+        304226,
+        314186
+      ],
+      [
+        324541,
+        334438
+      ],
+      [
+        344784,
+        354760
+      ],
+      [
+        365073,
+        374993
+      ],
+      [
+        385361,
+        395331
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/lady_with_the_dog.txt",
+    "bytes": 423298,
+    "sha256": "79eb6eeed77023b08bea36499bd1ac60ec6d84852b59714bb0b88cee21992a27",
+    "statistics": {
+      "characters": 423168,
+      "words": 74573,
+      "sentences_estimated": 4699,
+      "paragraphs": 1567,
+      "unique_characters": 100
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 395331,
+      "words": 71408,
+      "sentences_estimated": 4570,
+      "paragraphs": 1511,
+      "unique_characters": 80
+    }
+  },
+  "processed": {
+    "path": "data/processed/lady_with_the_dog.txt",
+    "bytes": 198827,
+    "sha256": "63a9c415884df2fb289312f2e039221e3367df82449b56418f6927ea60031762",
+    "statistics": {
+      "characters": 198809,
+      "words": 35888,
+      "sentences_estimated": 2187,
+      "paragraphs": 772,
+      "unique_characters": 77
+    }
+  }
+}

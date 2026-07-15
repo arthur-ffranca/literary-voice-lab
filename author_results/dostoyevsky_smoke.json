@@ -1,0 +1,48 @@
+{
+  "author": "dostoyevsky",
+  "smoke_test": true,
+  "epochs_requested": 2,
+  "epochs_completed": 2,
+  "gpu_visible": true,
+  "vocabulary_size": 106,
+  "sequence_length": 50,
+  "batch_size": 128,
+  "blocks": {
+    "train": 2,
+    "validation": 1,
+    "test": 1
+  },
+  "characters": {
+    "train": 19885,
+    "validation": 9971,
+    "test": 9930
+  },
+  "sequences": {
+    "train": 19785,
+    "validation": 9921,
+    "test": 9880
+  },
+  "duration_seconds": 17.757,
+  "history": {
+    "accuracy": [
+      0.161435,
+      0.233308
+    ],
+    "loss": [
+      3.198021,
+      2.788684
+    ],
+    "val_accuracy": [
+      0.216309,
+      0.277089
+    ],
+    "val_loss": [
+      2.911312,
+      2.562698
+    ]
+  },
+  "test_loss": 2.685692,
+  "test_accuracy": 0.254251,
+  "seed": "He looked at the door and thought",
+  "generated_text": "He looked at the door and thought wor ad oo wod an in an ip mian auutad il at sfee woutet ace fom ofd yoa tosd hatd an toun torion Ta reit ho an worot wits an to mhe hod thoug de ribdd anuheillend ar abis meod ho haut rore ator hitren atd\nan\nand an horlel he whore, las Todetta whout hocaoted pud wos heritted sotran o lind Tom mocid"
+}

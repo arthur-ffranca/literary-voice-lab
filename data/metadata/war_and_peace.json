@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:18.949286+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Leo Tolstoy",
+    "author_slug": "tolstoy",
+    "title": "War and Peace",
+    "book_slug": "war_and_peace",
+    "gutenberg_id": "2600",
+    "language": "English",
+    "translator": "Louise and Aylmer Maude",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/2600",
+    "text_url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    916,
+    3274859
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9991
+      ],
+      [
+        168294,
+        178233
+      ],
+      [
+        336542,
+        346413
+      ],
+      [
+        504735,
+        514711
+      ],
+      [
+        673013,
+        682930
+      ],
+      [
+        841243,
+        851185
+      ],
+      [
+        1009477,
+        1019417
+      ],
+      [
+        1177711,
+        1187659
+      ],
+      [
+        1345940,
+        1355894
+      ],
+      [
+        1514189,
+        1524162
+      ],
+      [
+        1682433,
+        1692412
+      ],
+      [
+        1850679,
+        1860609
+      ],
+      [
+        2018926,
+        2028852
+      ],
+      [
+        2187152,
+        2197105
+      ],
+      [
+        2355438,
+        2365361
+      ],
+      [
+        2523677,
+        2533588
+      ],
+      [
+        2691919,
+        2701836
+      ],
+      [
+        2860173,
+        2870076
+      ],
+      [
+        3028363,
+        3038310
+      ],
+      [
+        3196622,
+        3206590
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/war_and_peace.txt",
+    "bytes": 3359610,
+    "sha256": "2d5bb2ad5f422765e714617e21fa31bbaf8958aa79682c86fca6660fcc5d1b2b",
+    "statistics": {
+      "characters": 3293655,
+      "words": 568264,
+      "sentences_estimated": 33383,
+      "paragraphs": 12163,
+      "unique_characters": 113
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 3206590,
+      "words": 565120,
+      "sentences_estimated": 33254,
+      "paragraphs": 12107,
+      "unique_characters": 104
+    }
+  },
+  "processed": {
+    "path": "data/processed/war_and_peace.txt",
+    "bytes": 202912,
+    "sha256": "df54ce93e861226cbeef2b5cbc38006b4c898a74f853982171d994e49e2c4ba5",
+    "statistics": {
+      "characters": 198837,
+      "words": 34673,
+      "sentences_estimated": 2071,
+      "paragraphs": 1128,
+      "unique_characters": 90
+    }
+  }
+}

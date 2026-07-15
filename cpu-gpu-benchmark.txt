@@ -1,0 +1,22 @@
+CONTROLLED CPU VS GPU BENCHMARK
+===============================
+
+Model: Embedding 96 + LSTM 256 + LSTM 256 + Dense 78
+Data: 10,000 deterministic synthetic sequences of length 50
+Batch size: 32
+Epochs: 1
+Steps: 313
+
+CPU
+Time: 63.491 seconds
+Speed: 202.845 ms/step
+Loss: 4.3585
+
+GPU - NVIDIA GeForce GTX 1660 Ti
+Time: 13.076 seconds
+Speed: 41.775 ms/step
+Loss: 4.3585
+
+GPU SPEEDUP: 4.86x
+
+The identical loss confirms that both devices performed the same seeded work.

@@ -1,0 +1,52 @@
+{
+  "author": "tolstoy",
+  "smoke_test": false,
+  "epochs_requested": 3,
+  "epochs_completed": 3,
+  "gpu_visible": true,
+  "vocabulary_size": 106,
+  "sequence_length": 50,
+  "batch_size": 128,
+  "blocks": {
+    "train": 48,
+    "validation": 6,
+    "test": 6
+  },
+  "characters": {
+    "train": 477055,
+    "validation": 59641,
+    "test": 59685
+  },
+  "sequences": {
+    "train": 474655,
+    "validation": 59341,
+    "test": 59385
+  },
+  "duration_seconds": 588.14,
+  "history": {
+    "accuracy": [
+      0.384517,
+      0.488397,
+      0.525125
+    ],
+    "loss": [
+      2.149173,
+      1.727337,
+      1.588497
+    ],
+    "val_accuracy": [
+      0.456194,
+      0.504474,
+      0.52992
+    ],
+    "val_loss": [
+      1.854456,
+      1.665907,
+      1.58253
+    ]
+  },
+  "test_loss": 1.547957,
+  "test_accuracy": 0.535169,
+  "seed": "She entered the room and saw",
+  "generated_text": "She entered the room and saw with all at her hand for his malstan, but\nwhich his son had been bedree\nto the soldiers, and the affections and the contrade to\nlife which was days do her not her and and of his chartant of the first and Rasain, and the offers who on the count was she had not was only to the prosence of the face of"
+}

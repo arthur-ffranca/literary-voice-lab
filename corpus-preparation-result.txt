@@ -1,0 +1,32 @@
+CORPUS PREPARATION - VALIDATION RESULT
+==============================================================================
+BOOK: Notes from the Underground
+AUTHOR: Fyodor Dostoyevsky | TRANSLATOR: Constance Garnett
+GUTENBERG ID: 600 | LANGUAGE: English
+
+IDENTITY CHECKS
+Title: PASS | Author: PASS | Language: PASS
+Gutenberg START marker: PASS | Gutenberg END marker: PASS
+
+CORPUS STATISTICS
+Raw characters:       263,945
+Clean characters:     239,706
+Words:                 44,201
+Estimated sentences:    2,642
+Paragraphs:                525
+Unique characters:          82
+Sampling: FULL TEXT - below the 300,000 character limit
+
+REPRODUCIBILITY
+Second run source: CACHE
+Processed SHA-256:
+0a69d5d54179ce0d47cb6f96950eb8da894cc5961f08dbc1b7379d3b79e5eb3f
+Hash before rerun == hash after rerun: TRUE
+
+BEGINNING
+"Notes from the Underground / by Fyodor Dostoyevsky"
+
+ENDING
+"But enough; I don't want to write more from Underground."
+
+RESULT: CORPUS PREPARED AND VALIDATED SUCCESSFULLY

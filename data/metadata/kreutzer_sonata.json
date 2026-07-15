@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:18.547142+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Leo Tolstoy",
+    "author_slug": "tolstoy",
+    "title": "The Kreutzer Sonata and Other Stories",
+    "book_slug": "kreutzer_sonata",
+    "gutenberg_id": "689",
+    "language": "English",
+    "translator": "Benjamin R. Tucker",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/689",
+    "text_url": "https://www.gutenberg.org/cache/epub/689/pg689.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    955,
+    360961
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9997
+      ],
+      [
+        18074,
+        28024
+      ],
+      [
+        36129,
+        46057
+      ],
+      [
+        54118,
+        64053
+      ],
+      [
+        72152,
+        82118
+      ],
+      [
+        90207,
+        100097
+      ],
+      [
+        108195,
+        118140
+      ],
+      [
+        126258,
+        136175
+      ],
+      [
+        144261,
+        154239
+      ],
+      [
+        162303,
+        172220
+      ],
+      [
+        180356,
+        190261
+      ],
+      [
+        198375,
+        208285
+      ],
+      [
+        216376,
+        226334
+      ],
+      [
+        234458,
+        244340
+      ],
+      [
+        252435,
+        262427
+      ],
+      [
+        270482,
+        280449
+      ],
+      [
+        288502,
+        298463
+      ],
+      [
+        306552,
+        316506
+      ],
+      [
+        324596,
+        334543
+      ],
+      [
+        342649,
+        352581
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/kreutzer_sonata.txt",
+    "bytes": 385012,
+    "sha256": "d0936604ec9f1fa1f1558d236124938c84ed51a23176b5cee5530baef360794b",
+    "statistics": {
+      "characters": 379781,
+      "words": 67320,
+      "sentences_estimated": 4059,
+      "paragraphs": 1319,
+      "unique_characters": 94
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 352581,
+      "words": 64169,
+      "sentences_estimated": 3930,
+      "paragraphs": 1263,
+      "unique_characters": 85
+    }
+  },
+  "processed": {
+    "path": "data/processed/kreutzer_sonata.txt",
+    "bytes": 201907,
+    "sha256": "80ae41eb03f504a90f92efee96da26d1d428e821771c0f76c6991bb513ffe70b",
+    "statistics": {
+      "characters": 198861,
+      "words": 36045,
+      "sentences_estimated": 2250,
+      "paragraphs": 763,
+      "unique_characters": 83
+    }
+  }
+}

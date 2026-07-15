@@ -1,0 +1,48 @@
+TENSORFLOW GPU BENCHMARK - RESULTADO
+====================================
+
+GPU detectada: NVIDIA GeForce GTX 1660 Ti with Max-Q Design
+TensorFlow device: /physical_device:GPU:0
+Driver NVIDIA: 610.62
+TensorFlow: 2.21.0
+Python: 3.12.13
+
+Corpus: Crime and Punishment - Project Gutenberg 2554
+Caracteres de treino: 50.000
+Sequencias: 49.949 x 50
+Batch size: 32
+Epocas: 3
+
+EPOCA  TEMPO  MS/STEP  ACCURACY  LOSS    VAL_ACCURACY  VAL_LOSS
+1      40 s   32       0.2633    2.6716  0.3373        2.3579
+2      34 s   28       0.3688    2.1754  0.3926        2.1356
+3      35 s   28       0.4238    1.9668  0.4334        1.9829
+
+Tempo medio por epoca: 36.3 s
+Tempo total das epocas: 109 s
+
+Resultado: treinamento concluido com sucesso usando GPU.
+
+
+TESTE AMPLIADO - 150.000 CARACTERES
+===================================
+
+EPOCA  TEMPO  MS/STEP  ACCURACY  LOSS    VAL_ACCURACY  VAL_LOSS
+1      126 s  34       0.3617    2.2482  0.4419        1.8788
+2      123 s  33       0.4765    1.7746  0.4899        1.7023
+3      125 s  33       0.5205    1.6094  0.5145        1.6329
+
+Tempo medio por epoca: 124.7 s
+Tempo total das epocas: 374 s
+
+
+TESTE AMPLIADO - 300.000 CARACTERES
+===================================
+
+EPOCA  TEMPO  MS/STEP  ACCURACY  LOSS    VAL_ACCURACY  VAL_LOSS
+1      260 s  35       0.4080    2.0459  0.4858        1.7209
+2      254 s  34       0.5087    1.6346  0.5343        1.5432
+3      251 s  33       0.5424    1.5087  0.5535        1.4761
+
+Tempo medio por epoca: 255 s
+Tempo total das epocas: 765 s

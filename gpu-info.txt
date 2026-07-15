@@ -1,0 +1,15 @@
+NVIDIA GPU / WSL2
+=================
+
+GPU: NVIDIA GeForce GTX 1660 Ti with Max-Q Design
+Driver: 610.62
+VRAM: 6144 MiB
+CUDA reportada pelo driver Windows: 13.3
+TensorFlow: 2.21.0
+CUDA runtime do ambiente Python: 12.9
+cuDNN do ambiente Python: 9.24.0.43
+TensorFlow GPU device: /physical_device:GPU:0
+Memoria criada pelo TensorFlow: 4078 MB
+Compute capability: 7.5
+
+Validado em Ubuntu WSL2 em 12/07/2026.

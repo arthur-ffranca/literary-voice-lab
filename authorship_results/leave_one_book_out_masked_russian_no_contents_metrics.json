@@ -1,0 +1,157 @@
+{
+  "method": "leave-one-book-out character TF-IDF + logistic regression",
+  "chance_accuracy": 0.25,
+  "folds": [
+    {
+      "fold": 1,
+      "held_out_books": {
+        "dostoyevsky": "crime_and_punishment",
+        "tolstoy": "anna_karenina",
+        "conrad": "heart_of_darkness",
+        "chekhov": "lady_with_the_dog"
+      },
+      "train_samples": 157,
+      "test_samples": 78,
+      "features": 100000,
+      "accuracy": 0.794872,
+      "macro_f1": 0.756472,
+      "confusion_matrix": [
+        [
+          19,
+          0,
+          1,
+          0
+        ],
+        [
+          15,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "held_out_books": {
+        "dostoyevsky": "notes_from_underground",
+        "tolstoy": "kreutzer_sonata",
+        "conrad": "lord_jim",
+        "chekhov": "the_duel"
+      },
+      "train_samples": 157,
+      "test_samples": 78,
+      "features": 100000,
+      "accuracy": 0.961538,
+      "macro_f1": 0.960256,
+      "confusion_matrix": [
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "held_out_books": {
+        "dostoyevsky": "brothers_karamazov",
+        "tolstoy": "war_and_peace",
+        "conrad": "the_secret_agent",
+        "chekhov": "the_black_monk"
+      },
+      "train_samples": 156,
+      "test_samples": 79,
+      "features": 100000,
+      "accuracy": 0.924051,
+      "macro_f1": 0.925311,
+      "confusion_matrix": [
+        [
+          16,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          19,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          19
+        ]
+      ]
+    }
+  ],
+  "aggregate": {
+    "samples": 235,
+    "accuracy": 0.893617,
+    "macro_f1": 0.890045,
+    "confusion_matrix": [
+      [
+        54,
+        3,
+        1,
+        0
+      ],
+      [
+        17,
+        39,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        58,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        59
+      ]
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:17.085097+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Fyodor Dostoyevsky",
+    "author_slug": "dostoyevsky",
+    "title": "Notes from the Underground",
+    "book_slug": "notes_from_underground",
+    "gutenberg_id": "600",
+    "language": "English",
+    "translator": "Constance Garnett",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/600",
+    "text_url": "https://www.gutenberg.org/cache/epub/600/pg600.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    940,
+    245136
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9969
+      ],
+      [
+        12116,
+        22057
+      ],
+      [
+        24244,
+        34168
+      ],
+      [
+        36302,
+        46201
+      ],
+      [
+        48402,
+        58299
+      ],
+      [
+        60456,
+        70439
+      ],
+      [
+        72562,
+        82473
+      ],
+      [
+        84639,
+        94619
+      ],
+      [
+        96753,
+        106668
+      ],
+      [
+        108867,
+        118798
+      ],
+      [
+        120907,
+        130844
+      ],
+      [
+        132995,
+        142927
+      ],
+      [
+        145096,
+        155022
+      ],
+      [
+        157205,
+        167108
+      ],
+      [
+        169305,
+        179193
+      ],
+      [
+        181409,
+        191315
+      ],
+      [
+        193495,
+        203425
+      ],
+      [
+        205583,
+        215489
+      ],
+      [
+        217632,
+        227551
+      ],
+      [
+        229772,
+        239706
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/notes_from_underground.txt",
+    "bytes": 266982,
+    "sha256": "0beb3c98e3ed6a42215c17743a359224d21d60ff02c52a2092675a659cfb3f18",
+    "statistics": {
+      "characters": 263945,
+      "words": 47347,
+      "sentences_estimated": 2772,
+      "paragraphs": 581,
+      "unique_characters": 97
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 239706,
+      "words": 44201,
+      "sentences_estimated": 2642,
+      "paragraphs": 525,
+      "unique_characters": 82
+    }
+  },
+  "processed": {
+    "path": "data/processed/notes_from_underground.txt",
+    "bytes": 201018,
+    "sha256": "d7239bca0e43fdc1edb18a2892b6e79cc14d935acc5b298dee12f8a84c8651b0",
+    "statistics": {
+      "characters": 198565,
+      "words": 36568,
+      "sentences_estimated": 2200,
+      "paragraphs": 462,
+      "unique_characters": 80
+    }
+  }
+}

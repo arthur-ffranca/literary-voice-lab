@@ -1,0 +1,18 @@
+TEXT GENERATION EVOLUTION - SEED: Raskolnikov
+============================================================================
+10K / 1 EPOCH
+"Raskolnikov aoF e Io ted ha' Wte nif ve cao Ia hirete Ad hhod..."
+QUALITY: isolated fragments and mostly invented words.
+----------------------------------------------------------------------------
+50K / 3 EPOCHS                       ACC 42.38% | VAL ACC 43.34%
+"Raskolnikov the you meden a lewered on her full on nall..."
+QUALITY: sentence structure, punctuation and real words emerge.
+----------------------------------------------------------------------------
+150K / 3 EPOCHS                      ACC 52.05% | VAL ACC 51.45%
+"Raskolnikov was have been the ige yours even too, would drunk we said..."
+QUALITY: longer patterns, more real words and visibly better coherence.
+----------------------------------------------------------------------------
+300K / 3 EPOCHS                      ACC 54.24% | VAL ACC 55.35%
+"Raskolnikov and now! What server him, thought, Nastasya to a gentleman..."
+QUALITY: character names, scene vocabulary and longer sentence patterns.
+============================================================================

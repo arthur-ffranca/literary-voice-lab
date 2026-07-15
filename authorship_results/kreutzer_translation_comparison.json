@@ -1,0 +1,218 @@
+{
+  "work": "The Kreutzer Sonata",
+  "method": "category-aligned exploratory emotion codebooks; occurrences per 10,000 words",
+  "caveat": "Lexicons are language-specific and approximate. The comparison measures emphasis in translated vocabulary, not translation quality or character psychology.",
+  "scores": {
+    "english_gutenberg_benjamin_r_tucker": {
+      "words": 19765,
+      "categories": {
+        "guilt_remorse": {
+          "hits": 24,
+          "per_10k_words": 12.14,
+          "top_terms": {
+            "forgive": 7,
+            "sin": 5,
+            "conscience": 4,
+            "fault": 4,
+            "forgiveness": 1,
+            "guilty": 1,
+            "remorse": 1,
+            "sins": 1
+          }
+        },
+        "shame_humiliation": {
+          "hits": 10,
+          "per_10k_words": 5.06,
+          "top_terms": {
+            "ashamed": 3,
+            "degraded": 2,
+            "shame": 2,
+            "contempt": 1,
+            "humiliation": 1,
+            "insult": 1
+          }
+        },
+        "despair_misery": {
+          "hits": 30,
+          "per_10k_words": 15.18,
+          "top_terms": {
+            "suffer": 7,
+            "suffering": 5,
+            "suffered": 4,
+            "sorrow": 3,
+            "wretched": 3,
+            "despair": 2,
+            "sorrowful": 2,
+            "desperate": 1
+          }
+        },
+        "fear_anxiety": {
+          "hits": 32,
+          "per_10k_words": 16.19,
+          "top_terms": {
+            "fear": 15,
+            "fright": 5,
+            "anxious": 4,
+            "frightened": 4,
+            "terror": 2,
+            "afraid": 1,
+            "anxiety": 1
+          }
+        },
+        "jealousy_possessiveness": {
+          "hits": 41,
+          "per_10k_words": 20.74,
+          "top_terms": {
+            "jealousy": 20,
+            "jealous": 11,
+            "adultery": 2,
+            "possess": 2,
+            "betrayed": 1,
+            "infidelity": 1,
+            "possession": 1,
+            "suspect": 1
+          }
+        },
+        "anger_hatred": {
+          "hits": 23,
+          "per_10k_words": 11.64,
+          "top_terms": {
+            "hatred": 12,
+            "spite": 7,
+            "angry": 1,
+            "fury": 1,
+            "hate": 1,
+            "rage": 1
+          }
+        },
+        "desire_passion": {
+          "hits": 77,
+          "per_10k_words": 38.96,
+          "top_terms": {
+            "love": 47,
+            "desire": 12,
+            "desired": 9,
+            "passion": 3,
+            "loved": 2,
+            "lust": 2,
+            "passionate": 2
+          }
+        },
+        "violence": {
+          "hits": 28,
+          "per_10k_words": 14.17,
+          "top_terms": {
+            "kill": 6,
+            "killed": 6,
+            "death": 4,
+            "blood": 3,
+            "dead": 3,
+            "violence": 3,
+            "struck": 2,
+            "strike": 1
+          }
+        }
+      }
+    },
+    "portuguese_editora_34": {
+      "words": 31344,
+      "categories": {
+        "guilt_remorse": {
+          "hits": 34,
+          "per_10k_words": 10.85,
+          "top_terms": {
+            "consciência": 13,
+            "culpa": 5,
+            "perdão": 4,
+            "culpada": 3,
+            "perdoar": 3,
+            "arrepender": 2,
+            "pecado": 2,
+            "arrependimento": 1
+          }
+        },
+        "shame_humiliation": {
+          "hits": 14,
+          "per_10k_words": 4.47,
+          "top_terms": {
+            "vergonha": 8,
+            "humilhação": 3,
+            "desprezo": 2,
+            "humilhada": 1
+          }
+        },
+        "despair_misery": {
+          "hits": 22,
+          "per_10k_words": 7.02,
+          "top_terms": {
+            "sofrimento": 11,
+            "desespero": 3,
+            "infeliz": 2,
+            "sofrer": 2,
+            "solidão": 2,
+            "miserável": 1,
+            "miséria": 1
+          }
+        },
+        "fear_anxiety": {
+          "hits": 32,
+          "per_10k_words": 10.21,
+          "top_terms": {
+            "medo": 19,
+            "horror": 5,
+            "assustado": 4,
+            "pavor": 4
+          }
+        },
+        "jealousy_possessiveness": {
+          "hits": 29,
+          "per_10k_words": 9.25,
+          "top_terms": {
+            "ciúme": 19,
+            "posse": 3,
+            "adultério": 2,
+            "ciumento": 2,
+            "enciumado": 2,
+            "traição": 1
+          }
+        },
+        "anger_hatred": {
+          "hits": 43,
+          "per_10k_words": 13.72,
+          "top_terms": {
+            "raiva": 20,
+            "ódio": 18,
+            "rancor": 4,
+            "fúria": 1
+          }
+        },
+        "desire_passion": {
+          "hits": 87,
+          "per_10k_words": 27.76,
+          "top_terms": {
+            "amor": 63,
+            "paixão": 9,
+            "desejo": 7,
+            "luxúria": 5,
+            "desejar": 2,
+            "amava": 1
+          }
+        },
+        "violence": {
+          "hits": 28,
+          "per_10k_words": 8.93,
+          "top_terms": {
+            "morte": 7,
+            "matar": 5,
+            "matou": 4,
+            "arma": 3,
+            "sangue": 3,
+            "violência": 3,
+            "faca": 1,
+            "golpe": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+author,duration_seconds,final_train_accuracy,final_train_loss,final_validation_accuracy,final_validation_loss,test_accuracy,test_loss
+Fyodor Dostoyevsky,576.227,0.515676,1.621968,0.539503,1.534409,0.527083,1.566643
+Leo Tolstoy,588.140,0.525125,1.588497,0.529920,1.582530,0.535169,1.547957
+Joseph Conrad,611.237,0.508327,1.646608,0.530585,1.588094,0.517935,1.622922
+Anton Chekhov,609.125,0.507706,1.655007,0.517500,1.591718,0.515659,1.602094

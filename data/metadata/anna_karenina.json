@@ -1,0 +1,145 @@
+{
+  "prepared_at_utc": "2026-07-12T11:42:18.039883+00:00",
+  "source": "cache",
+  "manifest_entry": {
+    "author": "Leo Tolstoy",
+    "author_slug": "tolstoy",
+    "title": "Anna Karenina",
+    "book_slug": "anna_karenina",
+    "gutenberg_id": "1399",
+    "language": "English",
+    "translator": "Constance Garnett",
+    "max_characters": "200000",
+    "ebook_url": "https://www.gutenberg.org/ebooks/1399",
+    "text_url": "https://www.gutenberg.org/cache/epub/1399/pg1399.txt",
+    "status": "ready"
+  },
+  "validation": {
+    "title": true,
+    "language": true,
+    "author": true
+  },
+  "gutenberg_body_range": [
+    902,
+    2005521
+  ],
+  "sampling": {
+    "strategy": "twenty_distributed_chunks",
+    "chunk_count": 20,
+    "source_ranges": [
+      [
+        0,
+        9961
+      ],
+      [
+        102907,
+        112831
+      ],
+      [
+        205744,
+        215691
+      ],
+      [
+        308662,
+        318576
+      ],
+      [
+        411510,
+        421457
+      ],
+      [
+        514404,
+        524300
+      ],
+      [
+        617245,
+        627182
+      ],
+      [
+        720087,
+        730058
+      ],
+      [
+        822937,
+        832899
+      ],
+      [
+        925852,
+        935762
+      ],
+      [
+        1028726,
+        1038666
+      ],
+      [
+        1131569,
+        1141499
+      ],
+      [
+        1234447,
+        1244370
+      ],
+      [
+        1337326,
+        1347231
+      ],
+      [
+        1440184,
+        1450078
+      ],
+      [
+        1543031,
+        1552986
+      ],
+      [
+        1645885,
+        1655852
+      ],
+      [
+        1748784,
+        1758676
+      ],
+      [
+        1851650,
+        1861601
+      ],
+      [
+        1954488,
+        1964470
+      ]
+    ]
+  },
+  "raw": {
+    "path": "data/raw/anna_karenina.txt",
+    "bytes": 2067952,
+    "sha256": "a3e29e08c15c63bb22069f4256316c2ebebd422ecb5c33462ddc00ae00b27571",
+    "statistics": {
+      "characters": 2024317,
+      "words": 353795,
+      "sentences_estimated": 21689,
+      "paragraphs": 7744,
+      "unique_characters": 105
+    }
+  },
+  "clean_full": {
+    "statistics": {
+      "characters": 1964470,
+      "words": 350656,
+      "sentences_estimated": 21560,
+      "paragraphs": 7688,
+      "unique_characters": 96
+    }
+  },
+  "processed": {
+    "path": "data/processed/anna_karenina.txt",
+    "bytes": 203209,
+    "sha256": "d09cadb0e2d0140ca6168ac84b57554acb92785dbc84ef622149db52bd6f2169",
+    "statistics": {
+      "characters": 198740,
+      "words": 35089,
+      "sentences_estimated": 2162,
+      "paragraphs": 777,
+      "unique_characters": 91
+    }
+  }
+}
